@@ -47,13 +47,25 @@
 // on subject, and the last words carry the laugh: the mug
 // offers to stop narrating the owner's disappointment, which
 // it has plainly just done for the whole message.
+//
+// Revision pass (22/12/2026): the first draft explained the
+// ritual in a full sentence ("You keep lifting me, peering
+// in, and sighing like coffee respawns if you check again")
+// and ended on the abstract word "dignity". A text message
+// should sound texted, so the revision cuts to the three
+// beats as a question the mug throws back — "That hopeful
+// little lift, peer, sigh?" — adds the count "I felt all
+// nine" so the mug catches the owner in the act, keeps the
+// respawn turn, and spends the ending on a concrete promise
+// with the laugh last: stop narrating your disappointment.
+// 151 to 149 characters, same mechanism, tighter voice.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 const text =
-  "3pm. You keep lifting me, peering in, and sighing like coffee " +
-  "respawns if you check again. It does not. Refill me, and I " +
-  "will pretend this was dignity.";
+  "3pm. That hopeful little lift, peer, sigh? I felt all nine. " +
+  "Coffee does not respawn, bestie. Refill me and I will stop " +
+  "narrating your disappointment.";
 
 // Gate: UTF-8 text of 1 to 160 characters, not only white space.
 const LIMIT = 160;
